@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "442461718811",
+    "firebase_url": "https://wanderly-labs-default-rtdb.firebaseio.com",
+    "project_id": "wanderly-labs",
+    "storage_bucket": "wanderly-labs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:442461718811:android:bd54fc349cca84aeaaebbe",
+        "android_client_info": {
+          "package_name": "com.cse431.wanderly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDG60QwkvOobY7heN43UdnayuHb4xX8kZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

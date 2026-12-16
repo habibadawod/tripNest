@@ -1,0 +1,16 @@
+rules_version = '2';
+// Lab 5 Task 6.5 - Firestore rules
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId} {
+      allow read: if request.auth != null;
+      // this line stops traveler A from editing traveler B
+      allow create, update: if request.auth != null
+        && request.auth.uid == userId
+        && request.resource.data.userId == userId
+        && request.resource.data.name is string
+        && request.resource.data.name.size() < 50;
+      allow delete: if false;
+    }
+  }
+}
